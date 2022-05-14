@@ -1,5 +1,3 @@
-# How to publish (for maintainer)
-
 ## bump up patch version
 
 1. Merge PR whose title "Release v${next version}"
