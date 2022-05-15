@@ -42,6 +42,8 @@ gitGraph
 1. Change PR whose title "Release v${next patch version}" to "Release v${next minor version}" (Bellow referred to as ReleasePR)
 2. Bump up version all of "pacakge.json" in this monorepo
     * You can bump version by commenting `/bump-version minor` or `/bump-version major` on ReleasePR
+        * ex. https://github.com/ryu-sato/awesome-backup/pull/91#issuecomment-1126922687
+        * ex. https://github.com/ryu-sato/awesome-backup/pull/91#issuecomment-1126923158
 3. Merge the ReleasePR
 4. Publish release prepared as draft
     1. Lookup release from https://github.com/ryu-sato/awesome-backup/releases
