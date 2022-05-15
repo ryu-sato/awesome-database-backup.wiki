@@ -13,7 +13,7 @@ gitGraph
   branch stable
   commit id:"Release1" tag:"v0.0.1"
   checkout master
-  commit id:"BumpUpTo_v0.0.2(AUTO)"
+  commit id:"BumpUpTo_v0.0.2(AUTO_PR)"
   branch TOPIC_1..N
   commit
   checkout master
@@ -21,10 +21,10 @@ gitGraph
   checkout stable
   merge master tag:"v0.0.2"
   checkout master
-  commit id:"BumpUpTo_v0.0.3(AUTO)"
+  commit id:"BumpUpTo_v0.0.3(AUTO_PR)"
 ```
 -->
-[![](https://mermaid.ink/img/pako:eNqdkFFLwzAQx79KCJQqjLLNt7w5FfFlE-3eAuPW3Npgk5T0IkjpdzdtV6bDJ9_uLr9f7s91vHAKueBJ0mmrSbCOpaWmZw9NlcYuNaDtxoMtqi0YjKM4aQl92vesTxJpZ1paxgpnjKahOo4KawmONV6emFZC8jesEVpcSc4Iyjj4XGbLLLYjWGHx4QKxac-1uwmm2Te5O4zO-uZ-n-9uJ_O8M9-9vjwcVlm2_R3pj48N-hKvhRm7ZJ-wSfuZeP2PxHdzYr7g8d94XhXP3w2S5FShQclFLBWeINQ0bOgjGhoFhE9Kk_NcnKBuccEhkHv_sgUX5APO0KOG0oM5U_032T6hVw)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqdkFFLwzAQx79KCJQqjLLNt7w5FfFlE-3eAuPW3Npgk5T0IkjpdzdtV6bDJ9_uLr9f7s91vHAKueBJ0mmrSbCOpaWmZw9NlcYuNaDtxoMtqi0YjKM4aQl92vesTxJpZ1paxgpnjKahOo4KawmONV6emFZC8jesEVpcSc4Iyjj4XGbLLLYjWGHx4QKxac-1uwmm2Te5O4zO-uZ-n-9uJ_O8M9-9vjwcVlm2_R3pj48N-hKvhRm7ZJ-wSfuZeP2PxHdzYr7g8d94XhXP3w2S5FShQclFLBWeINQ0bOgjGhoFhE9Kk_NcnKBuccEhkHv_sgUX5APO0KOG0oM5U_032T6hVw)
+[![](https://mermaid.ink/img/pako:eNqdkcFqwzAMhl_FGEI2KKHtbr6t2xi7tKVLb4GgxmpiFtvBkQcj5N3nJC3tyk69SfL3WT92xwsrkQseRZ0yigTrWFwqenfQVHHoYg3KrByYolqDxjAKk5bQxX3P-ijKzJnODGOF1VrRUB1GhbUEhxovR0xJkfEd1ggtLjLOCMow-J4n8yS0I1hh8WU9sWnPrbvyutk3qc1HZ_nwvE83-Xb3OMmntelm-_GSL5Jk_TfVP3drdCXeCmfsEn_CJu069PKO0E9XofmMh6vDI8vwCd3gZZwq1JhxEUqJR_A1DUv6gPpGAuGbVGQdF0eoW5xx8GQ_f0zBBTmPZ-hVQelAn6j-F6cdo1k)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqdkcFqwzAMhl_FGEI2KKHtbr6t2xi7tKVLb4GgxmpiFtvBkQcj5N3nJC3tyk69SfL3WT92xwsrkQseRZ0yigTrWFwqenfQVHHoYg3KrByYolqDxjAKk5bQxX3P-ijKzJnODGOF1VrRUB1GhbUEhxovR0xJkfEd1ggtLjLOCMow-J4n8yS0I1hh8WU9sWnPrbvyutk3qc1HZ_nwvE83-Xb3OMmntelm-_GSL5Jk_TfVP3drdCXeCmfsEn_CJu069PKO0E9XofmMh6vDI8vwCd3gZZwq1JhxEUqJR_A1DUv6gPpGAuGbVGQdF0eoW5xx8GQ_f0zBBTmPZ-hVQelAn6j-F6cdo1k)
 
 
 ## bump up patch version
