@@ -5,7 +5,7 @@ Released source code is represented by a "stable" branch.
 To release, merge the "master" branch into the "stable" branch.
 The topic branches merged into the "master" branch are then incorporated into the "stable" branch.
 
-<!-- mermaid source codes. Since mermaid notation is not available on the Wiki, We use the "Mermaid Live Editor".
+<!-- mermaid source codes. Since mermaid notation is not available on the Wiki, We use the "Mermaid Live Editor". https://mermaid-js.github.io/
 ```mermaid
 %%{init: { 'gitGraph': {'mainBranchName': 'master'}} }%%
 gitGraph
